@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o webcraft-skrin.zip
+      - run: unzip -o webcraft-mod-audio.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
